@@ -26,7 +26,7 @@ The exported CSV headers confirm these report-ready columns are present: Amazon 
 
 ### 2. MySQL cleaning and problem solving
 
-I wrote the SQL scripts in [`sql/`](sql/) to profile and clean the tables. Examples of the work documented in those scripts:
+I wrote the SQL scripts listed at the repository root to profile and clean the tables. Examples of the work documented in those scripts:
 
 | Dataset | Cleaning or issue handled | SQL work recorded |
 |---|---|---|
@@ -58,31 +58,31 @@ I rebuilt the report from the prepared files. The five pages are shown below.
 
 #### Page 1 — International Sales
 
-![International Sales dashboard](screenshots/international-sales-overview.png)
+![International Sales dashboard](international-sales-overview.png)
 
 #### Page 2 — Amazon Sales Overview
 
-![Amazon Sales dashboard](screenshots/amazon-sales-overview.png)
+![Amazon Sales dashboard](amazon-sales-overview.png)
 
 #### Page 3 — Sale Report / Inventory
 
-![Sale Report inventory dashboard](screenshots/inventory-sale-report.png)
+![Sale Report inventory dashboard](inventory-sale-report.png)
 
 #### Page 4 — PL March 2021 Pricing
 
-![PL March 2021 pricing dashboard](screenshots/pl-march-2021-pricing.png)
+![PL March 2021 pricing dashboard](pl-march-2021-pricing.png)
 
 #### Page 5 — May 2022 Pricing
 
-![May 2022 pricing dashboard](screenshots/may-2022-pricing.png)
+![May 2022 pricing dashboard](may-2022-pricing.png)
 
 ## SQL files
 
-- [`amazon_sales_report_cleaned.sql`](sql/amazon_sales_report_cleaned.sql) — Amazon duplicate/missing checks, date conversion, month field, and analysis queries.
-- [`international_sales_combined.sql`](sql/international_sales_combined.sql) — duplicate removal, missing SKU/size handling, date/month preparation, and sales-value analysis.
-- [`may-2022.sql`](sql/may-2022.sql) — marketplace MRP comparisons and `min_platform_amount`.
-- [`P L March 2021.sql`](sql/P%20L%20March%202021.sql) — TP1/TP2 checks, marketplace MRP comparisons, and `min_platform_amount`.
-- [`sale report.sql`](sql/sale%20report.sql) — stock checks, duplicate removal, missing category/colour handling, and SKU repair.
+- [`amazon_sales_report_cleaned.sql`](amazon_sales_report_cleaned.sql) — Amazon duplicate/missing checks, date conversion, month field, and analysis queries.
+- [`international_sales_combined.sql`](international_sales_combined.sql) — duplicate removal, missing SKU/size handling, date/month preparation, and sales-value analysis.
+- [`may-2022.sql`](may-2022.sql) — marketplace MRP comparisons and `min_platform_amount`.
+- [`P L March 2021.sql`](P%20L%20March%202021.sql) — TP1/TP2 checks, marketplace MRP comparisons, and `min_platform_amount`.
+- [`sale report.sql`](sale%20report.sql) — stock checks, duplicate removal, missing category/colour handling, and SKU repair.
 
 ## Validation notes
 
@@ -94,3 +94,4 @@ I rebuilt the report from the prepared files. The five pages are shown below.
 ## Privacy and reuse
 
 This repository contains SQL scripts and aggregated report screenshots, not the source CSV rows or editable PBIX. The International Sales screenshot shows an unselected customer-name slicer; it does not display a customer name. Check the Kaggle dataset's current license before redistributing any source or transformed data. Do not add customer/order-level records, credentials, or private account details.
+
