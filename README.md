@@ -91,7 +91,3 @@ I rebuilt the report from the prepared files. The five pages are shown below.
 - Duplicate rules are based on the fields that define a repeated business record in each table. A repeated order ID by itself is not automatically a duplicate because an order can contain multiple products.
 - The SQL files are the working scripts from my project; table names may need adjustment if another person recreates the schema.
 
-## Privacy and reuse
-
-This repository contains SQL scripts and aggregated report screenshots, not the source CSV rows or editable PBIX. The International Sales screenshot shows an unselected customer-name slicer; it does not display a customer name. Check the Kaggle dataset's current license before redistributing any source or transformed data. Do not add customer/order-level records, credentials, or private account details.
-
